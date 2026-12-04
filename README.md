@@ -43,6 +43,8 @@ Processed **3,200+ YouTube videos** with PySpark and combined SBERT text embeddi
 <p>
   <a href="https://www.credly.com/badges/8b999653-2ecb-4622-8614-aba1aa4d790d/public_url"><img src="./aws-academy-data-engineering.png" width="100" alt="AWS Academy Data Engineering badge"></a>
   <a href="https://www.credly.com/badges/4a2f599b-1cbe-4172-907d-240844e9f5d9/public_url"><img src="./aws-academy-machine-learning.png" width="100" alt="AWS Academy Machine Learning badge"></a>
+  <img src="./aws-academy-generative-ai-foundations.png" width="100" alt="AWS Academy Generative AI Foundations badge">
+  <img src="./aws-academy-machine-learning-nlp.png" width="100" alt="AWS Academy Machine Learning for Natural Language Processing badge">
 </p>
 
 <details>
